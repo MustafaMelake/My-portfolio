@@ -10,5 +10,5 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  base: "/My-portfolio/",
+  base: "/My-portfolio",
 });
